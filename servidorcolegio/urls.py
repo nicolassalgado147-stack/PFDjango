@@ -16,6 +16,8 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
+from pdf import views
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -29,6 +31,10 @@ urlpatterns = [
      path('matricula/', include('matricula.urls', namespace='matricula')),
      path('profesor/', include('profesor.urls', namespace='profesor')),
      path('semestre/', include('semestre.urls', namespace='semestre')),
+     path('pdf/', include('pdf.urls')),
+     path('reporte/email/<str:correo>/', views.reporte_usuario_por_email, name="reporte_pdf_email"),
+
+     
 
 
      

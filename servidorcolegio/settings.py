@@ -48,6 +48,7 @@ INSTALLED_APPS = [
     'matricula',
     'calificacion',
     'servidorcolegio',
+    'pdf',
 ]
 
 MIDDLEWARE = [
@@ -126,3 +127,16 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'smtp.gmail.com'
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER = 'nicolassalgado147@gmail.com'
+EMAIL_HOST_PASSWORD = 'hlln zyyn izrw cpmp'  # NO la contraseña normal
+
+import pdfkit
+
+PDFKIT_CONFIG = pdfkit.configuration(
+    wkhtmltopdf=r"C:\Program Files\wkhtmltopdf\bin\wkhtmltopdf.exe"
+)

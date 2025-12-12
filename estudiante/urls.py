@@ -1,10 +1,11 @@
 from django.urls import path
-from .views import EstudianteListView, EstudianteCreateView, EstudianteDeleteView
+from . import views
 
 app_name = 'estudiante'
 
 urlpatterns = [
-    path('', EstudianteListView.as_view(), name='listar'),
-    path('nuevo/', EstudianteCreateView.as_view(), name='nuevo'),
-    path('borrar/<int:pk>/', EstudianteDeleteView.as_view(), name='borrar'),
+    path('', views.EstudianteListView.as_view(), name='listar'),
+    path('nuevo/', views.EstudianteCreateView.as_view(), name='nuevo'),
+    path('borrar/<int:pk>/', views.EstudianteDeleteView.as_view(), name='borrar'),
+    path('enviar_pdf/', views.enviar_pdf, name='enviar_pdf'),
 ]

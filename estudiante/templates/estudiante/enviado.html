@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Enviado{% endblock %}
+
+{% block content %}
+<h2>El PDF fue enviado correctamente 🎉</h2>
+<a href="{% url 'estudiante:listar' %}">Volver</a>
+{% endblock %}
