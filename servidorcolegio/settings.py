@@ -137,6 +137,11 @@ EMAIL_HOST_PASSWORD = 'hlln zyyn izrw cpmp'  # NO la contraseña normal
 
 import pdfkit
 
+import pdfkit
+
+# ... otras configuraciones
+
 PDFKIT_CONFIG = pdfkit.configuration(
-    wkhtmltopdf=r"C:\Program Files\wkhtmltopdf\bin\wkhtmltopdf.exe"
+    # ¡Esta es tu nueva ruta real!
+    wkhtmltopdf=r'C:\Users\nicol\wkhtmltopdf\bin\wkhtmltopdf.exe'
 )
